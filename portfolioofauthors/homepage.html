@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        Indian Authors
+    </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: aliceblue;
+        }
+
+        header {
+            background-color:blanchedalmond;
+            text-align: center;
+            color: brown;
+        }
+
+        .author {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        #im{
+            float: right;
+        }
+
+        #p{
+            float: left;
+        }
+        button {
+            display: inline-block;
+            padding: 0.3em 1.2em;
+            text-align: center;
+            color: #FFFFFF;
+            background-color: #1D3462;
+        }
+
+        ul#menu li {
+            display: inline-block;
+            border-radius: 10px;
+            width: 250px;
+            height: 200px;
+            padding: 5px;
+            border: 1px rgb(19, 14, 1);
+            background-color: rgb(255, 235, 205);
+            text-align: center;
+        }
+
+        * {
+            padding: 0%;
+            margin: 0%;
+            text-decoration: none;
+            list-style: none;
+            box-sizing: border-box;
+        }
+
+        nav {
+            background-color: rgb(248, 123, 5);
+            height: 140px;
+        }
+
+        footer {
+            background-color: #f28d12;
+            color: #FFFFFF;
+            height: 100px;
+            text-align: center;
+        }
+
+        label.logo {
+            color: #FFFFFF;
+            font-size: 35px;
+            line-height: 60px;
+            padding: 0 10px;
+            font-weight: bold;
+        }
+
+        nav ul li {
+            display: inline-block;
+            line-height: 80px;
+            margin: 0 5px;
+        }
+
+        nav ul li a {
+            color: white;
+            font-size: 17px;
+            text-transform: uppercase;
+            padding: 7px 13px;
+            border-radius: 3px;
+        }
+
+        a.active,
+        a:hover {
+            background: #f9ae01;
+            transition: .5s;
+        }
+
+        .h3{
+            padding: 10px;
+            text-align: center;
+        }
+        .h2{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <label class="logo">Portfolio.X</label>
+        <ul>
+            <li><a class="active" href="#">Home</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Authors</a></li>
+            <li><a href="#">Interviews</a></li>
+            <li><a href="#">Books</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Publishers</a></li>
+            <li><a href="#">E Magazine</a></li>
+            <li><a href="#">Podcast</a></li>
+            <li><a href="#">Blog</a></li>
+            <form><input type="text" placeholder="Search"></form>
+        </ul>
+    </nav>
+    <header>
+        <h1><u><b>Indian Authors</b></u></h1>
+    </header>
+    <h3 class="h3">Top 5 Indian Authors Who Changed the Face of Indian Literature</h3>
+    <br>
+    <p id="p">
+        Here's a list of the Top 5 Indian Authors who significantly impacted the evolution of literature in India
+        on Nov 09, 2022.
+       <img src="add.png" alt="addvertisement" height="120px" width="150px" id="im">
+        India boasts a dignified literary heritage dating back more than 3,000 years. Despite having a relatively recent
+        history, Indian English literature is correspondingly full of highly regarded and award-winning literary works
+        that no bibliophile should miss.
+        <br>
+        <br>
+        To help you get started, we've compiled a list of the Top 5 Indian Authors who significantly impacted the
+        evolution of literature in India.
+    </p>
+    <br>
+    <br>
+    <h2 class="h2"><u>List of the Authors</u></h2>
+    <br>
+    <p>Click anyone about whom you want to know</p>
+    <br>
+    <br>
+    <ul id="menu">
+        <div class="author">
+            <li>
+                <img src="R.N.Tagore.jpeg" alt="Rabindranath Tagore" height="80%" width="50%">
+                <br>
+                <a href="/Users/sweetysaha/Desktop/HTML/Rabindranath.html"> Rabindranath Tagore</a>
+                <br>
+            </li>
+
+            <li>
+                <img src="saratchandra.jpeg" alt="Sarat Chandra Chattopadhay" height="80%" width=" 50%">
+                <br>
+                <a href="/Users/sweetysaha/Desktop/HTML/sarat.html">Sarat Chandra Chattopadhay</a>
+                <br>
+            </li>
+
+            <li>
+                <img src="ruskinbond.jpeg" alt="Ruskin Bond" height="80%" width="50%">
+                <br>
+                <a href="/Users/sweetysaha/Desktop/HTML/ruskinbond.html">Ruskin Bond</a>
+                <br>
+            </li>
+
+            <li>
+                <img src="R.K.Narayan.jpeg" alt="R.K.Narayan" height="80%" width="50%">
+                <br>
+                <a href="/Users/sweetysaha/Desktop/HTML/rnarayan.html">R.K.Narayan</a>
+                <br>
+            </li>
+
+            <li>
+                <img src="Arundhati Roy.jpeg" alt="Arundhati Roy" height="80%" width="50%">
+                <br>
+                <a href="/Users/sweetysaha/Desktop/HTML/arundhatiroy.html">Arundhati Roy</a>
+                <br>
+            </li>
+        </div>
+    </ul>
+    <button onclick="location.href='home.html'">Home Page</button>
+    <button onclick="location.href='Rabindranath.html'">Next Page</button>
+    <footer >
+        <h5>What on your mind!</h5>
+        <form>
+            <input type="text" placeholder="Enter Your Name">
+            <input type="email" placeholder="Enter E-mail ID">
+            <input type="text" placeholder="Comment here"></form>
+    </footer>
+</body>
+
+</html>

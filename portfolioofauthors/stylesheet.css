@@ -1,0 +1,32 @@
+            body
+            {
+                background-color: bisque;
+                font-family: Arial, sans-serif;
+            }
+            header
+            {
+                background-color: brown;
+                text-align: center;
+                color:white;
+                padding: 1px;
+                font-size: 50px;
+            }
+            ul#menu li
+            {
+                float: left;
+                display: inline-block;
+                width: 700px;
+                height: 200px;
+            }
+            #li{
+                align-content: center;
+            }
+            button
+            {
+                display:inline-block;
+                padding: 0.3em 1.2em;
+                text-align: center;
+                color: #FFFFFF;
+                background-color: #1D3462;
+            }
+           
